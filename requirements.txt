@@ -1,0 +1,13 @@
+tensorflow==2.17.0
+numpy==1.26.4
+matplotlib==3.9.2
+pandas==2.2.3
+jupyter==1.1.1
+
+Not in requirements.txt, but required system-level packages:
+
+CUDA Toolkit 12.3 or 12.
+cuDNN 9.x
+NVIDIA driver ≥ 530
+
+You can check your GPU detection 
